@@ -5,18 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3e84f404-ecac-4033-b7d0-31b349932484" name="변경" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/BBC_RNN_Classifier_project.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/model.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/predict.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/preprocess.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/train.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/data.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/train.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/train.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,67 +29,79 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "oojo-9"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/oojo-9/BBC_RNN_Classifier_project.git",
+    "accountId": "ff0ba2c2-14e7-43cf-aba6-cd97520856b3"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.495608386395271E-11" />
-      <entry key="MS500" value="0.01966986279441684" />
-      <entry key="S2" value="2.1169987545306697" />
-      <entry key="S5" value="7.575234686284201" />
-      <entry key="S10" value="16.47353629154952" />
-      <entry key="S30" value="35.04585586838355" />
-      <entry key="S60" value="43.65832226701305" />
-      <entry key="M2" value="48.93618533967557" />
-      <entry key="M5" value="52.47259001490138" />
-      <entry key="M10" value="53.71863978070094" />
-      <entry key="M15" value="54.14178485443193" />
-      <entry key="M30" value="54.56889186040975" />
-      <entry key="H1" value="54.783943322944" />
-      <entry key="H2" value="54.89184570010027" />
-      <entry key="H4" value="54.945891320927174" />
-      <entry key="D1" value="54.99097750448084" />
-      <entry key="W1" value="54.998710964703115" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000341944872" />
+      <entry key="S5" value="1.002656735569191" />
+      <entry key="S10" value="1.1579003339855942" />
+      <entry key="S30" value="5.284209122296661" />
+      <entry key="S60" value="14.682160696901983" />
+      <entry key="M2" value="30.835446734730617" />
+      <entry key="M5" value="67.55203439667292" />
+      <entry key="M10" value="122.87198004273377" />
+      <entry key="M15" value="165.82114076599944" />
+      <entry key="M30" value="238.9557945129739" />
+      <entry key="H1" value="294.3884349507701" />
+      <entry key="H2" value="328.88563284593215" />
+      <entry key="H4" value="348.18105132198104" />
+      <entry key="D1" value="365.4188753854985" />
+      <entry key="W1" value="368.48561018049" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.000000007766975" />
-      <entry key="MS500" value="1.0238808831369557" />
-      <entry key="S2" value="1.3931086460701658" />
-      <entry key="S5" value="1.6883432188135985" />
-      <entry key="S10" value="1.8296645218481977" />
-      <entry key="S30" value="1.9396530037512976" />
-      <entry key="S60" value="1.9693570053139853" />
-      <entry key="M2" value="1.9845592949710977" />
-      <entry key="M5" value="1.9937948701493071" />
-      <entry key="M10" value="1.9968926071294275" />
-      <entry key="M15" value="1.9979273303918323" />
-      <entry key="M30" value="1.9989631276437745" />
-      <entry key="H1" value="1.9994814293641352" />
-      <entry key="H2" value="1.999740681058911" />
-      <entry key="H4" value="1.9998703321225761" />
-      <entry key="D1" value="1.9999783875193815" />
-      <entry key="W1" value="1.9999969124741703" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.899966151484743E-194" />
+      <entry key="S2" value="6.70315465332264E-49" />
+      <entry key="S5" value="8.112653989705046E-20" />
+      <entry key="S10" value="4.583408553534382E-10" />
+      <entry key="S30" value="0.0019216245469478876" />
+      <entry key="S60" value="0.11415956197494656" />
+      <entry key="M2" value="1.0564873321139288" />
+      <entry key="M5" value="4.49281217066664" />
+      <entry key="M10" value="7.764346280843406" />
+      <entry key="M15" value="9.57227102699247" />
+      <entry key="M30" value="12.124266940276591" />
+      <entry key="H1" value="13.84223406241165" />
+      <entry key="H2" value="14.85698908233527" />
+      <entry key="H4" value="15.411125863447035" />
+      <entry key="D1" value="15.89931817044707" />
+      <entry key="W1" value="15.985553082052435" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0013340239409851446" />
-      <entry key="MS500" value="0.29733024950958764" />
-      <entry key="S2" value="3.159663839920742" />
-      <entry key="S5" value="9.085551494888287" />
-      <entry key="S10" value="18.202986408571647" />
-      <entry key="S30" value="36.947591078838485" />
-      <entry key="S60" value="45.60785374140787" />
-      <entry key="M2" value="50.91057849277188" />
-      <entry key="M5" value="54.46225203446598" />
-      <entry key="M10" value="55.71345438912261" />
-      <entry key="M15" value="56.138324241241754" />
-      <entry key="M30" value="56.567159700735274" />
-      <entry key="H1" value="56.78307677788201" />
-      <entry key="H2" value="56.89141231101731" />
-      <entry key="H4" value="56.94567459721697" />
-      <entry key="D1" value="56.990941379808625" />
-      <entry key="W1" value="56.99870580393637" />
+      <entry key="MS100" value="0.8235910172675731" />
+      <entry key="MS500" value="0.9619274546647747" />
+      <entry key="S2" value="0.9903429023261133" />
+      <entry key="S5" value="0.998637371054294" />
+      <entry key="S10" value="1.1507739731847573" />
+      <entry key="S30" value="5.222137311415681" />
+      <entry key="S60" value="14.65038876510516" />
+      <entry key="M2" value="31.662932513061694" />
+      <entry key="M5" value="71.82142048487874" />
+      <entry key="M10" value="130.4760648172773" />
+      <entry key="M15" value="175.27101224773864" />
+      <entry key="M30" value="251.0090532374314" />
+      <entry key="H1" value="308.1921864939881" />
+      <entry key="H2" value="343.72255216881905" />
+      <entry key="H4" value="363.5819232457956" />
+      <entry key="D1" value="381.3164530510734" />
+      <entry key="W1" value="384.4709138324284" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -118,7 +122,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -141,11 +145,22 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1782702312995</updated>
-      <workItem from="1782702315146" duration="810000" />
+      <workItem from="1782702315146" duration="2698000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/app/data.py</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
